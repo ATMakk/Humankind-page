@@ -1,0 +1,360 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+header {
+    background-color: #0d1422;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+ header img {
+    width: 200px;
+ }
+ header>div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+ }
+ nav {
+    display: flex;
+    gap: 25px;
+ }
+  a {
+    text-decoration: none;
+    color: white;
+    
+  }
+   button {
+    background-color: #cfd0d3;
+    border: none;
+    color: #0d1422;
+    font-weight: bolder;
+    padding: 10px 17px;
+    border-radius: 8px;
+   }
+   .hero {
+    background-image: url(media/KeyArt_Oceania_3840x2160\ \(2\)\ \(1\).jpg);
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+   }
+   .hero>button {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 5px;
+    font-size: 13px;
+    padding: 10px 30px;
+    transition: all 0.5s;
+   }
+   .hero>img {
+      width: 300px;
+   }
+   .hero>button:hover {
+    color: #0d1422;
+    background-color: white;
+   }
+   hr {
+      border: 4px solid white;
+   }
+   .push {
+      width: 100%;
+      background-color: #0d1422;
+      padding: 20px;
+   }
+   .push>img {
+      display: block;
+      width: 400px;
+      margin: auto;
+   }
+   .video-section {
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      
+   }
+   .card {
+      color: white;
+      width: 200px;
+   }
+   .video-card {
+      position: relative;
+   
+   }
+   .video-card>p {
+      text-transform: uppercase;
+      font-weight: bolder;
+      width: 200px;
+      text-align: center;
+      position: absolute;
+      bottom: 20px;
+      font-size: 14px;
+   }
+   .video-card>video {
+      border-radius: 10px;
+      width: 200px;
+   }
+   .video-text {
+      font-size: 14px;
+      margin: 10px;
+      
+   }
+   .question {
+      text-transform: uppercase;
+      font-weight: bolder;
+      margin: 0px 10px;
+      font-size: 15px;
+   }
+   .play {
+      background-image: url(media/promo-bg.jpg);
+      width: 100%;
+      height: 550px;
+   }
+   /* .img1 {
+      display: inline;
+      float: right;
+      position: relative;      
+   } */
+   .img1>img {
+      width: 600px;
+      height: 400px;
+      padding-right: 10px;
+      padding-top: 60px;
+      
+   }
+   .pltext {
+      width: 600px;
+      display: block;
+      padding: 60px 40px;
+   }
+   .list {
+      padding: 10px 20px;
+   }
+   .by {
+      padding: 10px 0px;
+   }
+   .play>button {
+      background-color: black;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+      padding: 20px 30px;
+      position: relative;
+      margin-left: 40px;
+      }
+      .playtoday {
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         font-size: 35px;
+      }
+      .join {
+         background-image: url(media/second-promo-landscape.jpg);
+         width: 100%;
+         height: 620px;  
+      }
+      .jointext {
+         color: white;
+         width: 600px;
+         position: relative;
+         left: 630px;
+         top: -400px; 
+      }
+      .joinimg>img {
+         width: 630px;
+         height: 400px;
+         display: inline; 
+         margin-top: 80px;
+      }
+      
+      .join>button {
+         padding: 20px 30px;
+         margin-left: 625px;
+         position: relative;
+         bottom: 370px;
+      }
+      .join>button:hover {
+         border: 1px solid white;
+         padding: 20px 30px;
+         background-color: transparent;
+      }
+      .anime {
+         background-image: url(media/quote_bg.jpg);
+         background-size: cover;
+         width: 100%;
+         height: 200px;
+         position: relative;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+      }
+      .anime>div {
+         color: white;
+         text-align: center;
+         text-transform: uppercase;
+         font-size: 16px;
+         position: absolute;
+         top: 18px;
+         animation: ani 10s linear infinite;
+         opacity: 0;
+      }
+      @keyframes ani {
+         0% {opacity: 0;}
+         25% {opacity: 1;}
+         45% {opacity: 0;}
+         100% {opacity: 0;}
+      }
+      .anime>div:nth-child(1) {
+         animation-delay: 0s;
+      }
+      .anime>div:nth-child(2) {
+         animation-delay: 3s;
+      }
+      .anime>div:nth-child(3) {
+         animation-delay: 6s;
+      }
+
+      .togeda {
+         background-image: url(media/G2G-Background.jpg);
+         background-position:center;
+         width: 100%;
+         height: 400px;
+      }
+      .togeda>img {
+         width: 400px;
+         position: relative;
+         top: 70px;
+         left: 40px;
+      }
+      .togeda>p {
+         color: white;
+         position: relative;
+         top: 90px;
+         left: 40px;
+         font-size: 13px;
+      }
+      .togeda>button {
+         border: 1px solid white;
+         background-color: transparent;
+         padding: 15px 30px;
+         text-transform: uppercase;
+         position: relative;
+         top: 120px;
+         left: 40px;
+         padding-right: 10px;
+         padding-left: 50px;
+         color: white;
+      }
+      .togeda>button:hover {
+         background-color: aliceblue;
+         color: rgb(40, 30, 22);
+      }
+      .footer {
+         background-color: #13223f;
+         padding: 80px 80px;
+         width: 100%;
+         height: 500px;
+      }
+      .img1 {
+         position:relative;
+         width: 200px;
+         padding: 0px 20px; 
+         margin-bottom: 30px;    
+      }
+      .img2 {
+         position:relative;
+         width: 200px;
+         padding: 0px 20px; 
+         margin-bottom: 39px;    
+      }
+      
+      .footer>hr {
+         border: 1px solid white;
+      }
+     .f_space {
+         color: white;
+         font-size: 12px;
+         display: block;
+         margin: 30px 0px;
+      }
+      .aa {
+         position: relative;
+         top: 30px;
+         gap: 50px;
+         display: flex;
+      }
+      .dilogos {
+         position: relative;
+         gap: 30px;
+         display: flex;
+      }
+      .logoos {
+         width: 20px;
+         height: 20px;
+         margin-top: 80px;
+      } 
+      .ilog{
+         background-color: aliceblue;
+         border: 8px solid white;
+         width: 200px;
+      }
+      .ilogo {
+         position: relative;
+         top: 70px;
+         width: 80px; 
+      }
+      .gridsection {
+         width: 100%;
+         color: white;
+         padding: 20px;
+         background-color: #131622;
+         width: 100%;
+         display: grid;
+      }
+      .gridsection>h1 {
+         text-transform: uppercase;
+         color: rgb(255, 255, 255);
+         font-weight:400;
+         text-align: center;
+         margin: 30px 0;
+      }
+      .med {
+         display: flex;
+         width: 100%;
+         justify-content: flex-end;
+         gap: 10px;
+         margin: 10px auto;
+      }
+      .grid>img {
+         width: 100%;
+      }
+      .launch {
+         grid-column: 1/3;
+         grid-row: 1/3;
+      }
+      .trade {
+         grid-column: 3/5;
+         grid-row: 1/3;
+      }
+      
+      .grid {
+         display: grid;
+         width: 100%;
+         grid-template-columns: 1fr 1fr 1fr 1fr;
+         grid-template-rows: 1fr 1fr 1fr 1fr;
+         gap: 10px;
+         margin: 0 auto;
+      }
+     
+      
